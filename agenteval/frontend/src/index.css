@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-ink-950 text-mist-100 font-body antialiased;
+  background-image:
+    linear-gradient(to right, #1e253133 1px, transparent 1px),
+    linear-gradient(to bottom, #1e253133 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+::selection {
+  background: #35d0ba33;
+}
+
+.panel {
+  @apply bg-ink-900 border border-ink-600 rounded-lg;
+}
+
+.eyebrow {
+  @apply font-mono text-[11px] tracking-[0.18em] uppercase text-mist-400;
+}
+
+.score-readout {
+  @apply font-mono tabular-nums;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #232b38;
+  border-radius: 4px;
+}
